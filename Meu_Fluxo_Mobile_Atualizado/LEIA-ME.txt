@@ -1,0 +1,16 @@
+MEU FLUXO — PUBLICAÇÃO NO GITHUB E VERCEL
+
+Este pacote está configurado para seu projeto Supabase existente.
+A URL e a chave publishable são públicas por definição; não inclua chaves secretas, senhas ou backups no GitHub. O acesso depende das regras do banco e da autenticação já configuradas.
+
+1. Descompacte o ZIP. No GitHub, crie um repositório e envie os ARQUIVOS e a pasta icons que estão dentro da pasta extraída. O arquivo index.html deve ficar na raiz do repositório. Não envie o ZIP fechado.
+2. Na Vercel, crie um projeto e importe esse repositório GitHub. Para este site estático selecione Other/outro, caso seja solicitado. Não é necessário comando de build ou package.json. Use a raiz do repositório como Root Directory e faça o deploy.
+3. No Supabase, em Authentication > URL Configuration, coloque o endereço HTTPS gerado pela Vercel como Site URL. Em Redirect URLs, adicione também esse endereço completo. Isso ajuda a confirmação de e-mail a retornar ao sistema.
+4. Abra o endereço no celular. No Android, use Instalar aplicativo, se o navegador oferecer, ou o menu do navegador. No iPhone, abra no Safari e selecione Compartilhar > Adicionar à Tela de Início.
+5. Entre com sua conta autorizada. No segundo aparelho, use outra conta autorizada nas configurações. Teste criando e apagando uma conta pequena nos dois aparelhos.
+
+DADOS ANTIGOS: Se os dados já estão no Supabase, entrar no site acessa a mesma base. Dados salvos apenas no HTML local não passam automaticamente para o novo endereço: exporte o backup no arquivo antigo e importe no site. A importação substitui o estado online: faça backup antes.
+
+Esta versão requer internet para entrar e editar; não possui fila offline. A publicação e o funcionamento do Realtime em dois aparelhos precisam ser testados depois do deploy. O cache não armazena dados financeiros; o service worker busca a página sempre na rede.
+
+ATUALIZAÇÃO MOBILE E PARCELAS: em telas pequenas, o gerencial exibe cada período em bloco. Ao excluir uma conta parcelada, escolha uma parcela ou todas as parcelas em aberto do mesmo parcelamento; as pagas são preservadas. Substitua os arquivos na pasta Meu_Fluxo_GitHub_Vercel do repositório. O GitHub conectado à Vercel iniciará novo deploy. Os dados já salvos permanecem no Supabase; não execute o SQL novamente.
